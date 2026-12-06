@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+# Add sitemap.xml after you choose and publish your final domain.
